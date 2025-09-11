@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects — Aryan Raval</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1 class="sr-only">Projects</h1>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="index.html#home" aria-label="Go to home">
+        <span class="spark"></span><span>Aryan Raval</span>
+      </a>
+      <nav style="display:flex;gap:8px">
+        <a href="about.html">About</a>
+        <a href="career.html">Career</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="contact.html" class="btn">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section style="padding-top:34px">
+      <h2 class="section-title">Projects <span class="rule"></span></h2>
+
+      <article class="card project">
+        <div class="badge">A</div>
+        <div>
+          <h3>Course Scheduler with Conflict Solver</h3>
+          <p class="note">Detects conflicts and proposes valid schedules using interval scheduling.</p>
+          <div class="tags" style="margin-bottom:10px"><span class="tag">Algorithms</span><span class="tag">Interval scheduling</span><span class="tag">Data modeling</span><span class="tag">UX</span></div>
+          <ul>
+            <li><strong>MVP</strong>: import class blocks, detect conflicts, greedy by earliest finish.</li>
+            <li><strong>Stretch</strong>: constraints, ICS export, heuristic scoring.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card project">
+        <div class="badge">B</div>
+        <div>
+          <h3>Pathfinding Visualizer Pro</h3>
+          <p class="note">Interactive grid visualizer for A*, Dijkstra, BFS/DFS.</p>
+          <div class="tags" style="margin-bottom:10px"><span class="tag">A*</span><span class="tag">Dijkstra</span><span class="tag">BFS/DFS</span><span class="tag">Front-end craft</span></div>
+          <ul>
+            <li><strong>MVP</strong>: step-through visualization, open/closed sets.</li>
+            <li><strong>Stretch</strong>: weighted terrains, portals, dynamic obstacles, perf benches.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card project">
+        <div class="badge">C</div>
+        <div>
+          <h3>Interview DS&amp;A Bench Suite</h3>
+          <p class="note">Clean implementations with microbenchmarks for core structures.</p>
+          <div class="tags" style="margin-bottom:10px"><span class="tag">Heap</span><span class="tag">Trie</span><span class="tag">Union-Find</span><span class="tag">RB-Tree</span><span class="tag">Measurement</span></div>
+          <ul>
+            <li><strong>MVP</strong>: heap, trie, union-find, RB-tree + microbenches.</li>
+            <li><strong>Stretch</strong>: visualization, proofs, perf vs STL.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap"><span class="note">© 2025 Aryan Raval</span></div>
+  </footer>
+</body>
+</html>
