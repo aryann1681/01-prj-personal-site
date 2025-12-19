@@ -4,189 +4,249 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Aryan Raval • Portfolio</title>
-  <meta name="description" content="Aryan Raval — Computer Science Junior at ASU building full-stack projects with a security mindset." />
-  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Aryan Raval — Computer Science Engineering student at ASU (GPA 4.0) building full-stack and data-driven projects with a security mindset." />
+  <meta name="theme-color" content="#0b0f14" />
+  <link rel="stylesheet" href="./styles.css?v=1" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <h1 class="sr-only">Aryan Raval — Portfolio</h1>
 
-  <!-- Header (nav opens separate pages; brand returns to hero) -->
   <header>
     <div class="wrap nav">
-      <a class="brand" href="index.html#home" aria-label="Go to home">
+      <a class="brand" href="./index.html#home" aria-label="Go to home">
         <span class="spark" aria-hidden="true"></span>
-        <span>Aryan Raval</span>
+        <span class="brand-text">Aryan Raval</span>
       </a>
-      <nav style="display:flex;gap:8px">
-        <a href="about.html">About</a>
-        <a href="career.html">Career</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html" class="btn">Contact</a>
+
+      <nav class="navlinks" aria-label="Primary navigation">
+        <a href="./about.html">About</a>
+        <a href="./career.html">Career</a>
+        <a href="./projects.html">Projects</a>
+        <a href="./contact.html" class="btn">Contact</a>
       </nav>
     </div>
   </header>
 
-  <!-- HERO -->
-  <section class="cover" id="home" aria-label="Cover">
-    <div class="cover__img" aria-hidden="true"></div>
-    <div class="wrap cover__content">
-      <div class="hero">
-        <div class="hero-text">
-          <span class="pill">Computer Science Junior • ASU</span>
-          <p class="lede">Full-stack student developer with a security mindset.</p>
-          <p class="sub">
-            I design and build small, testable features that ship fast and age well. My focus is clean data models,
-            measurable performance, and interfaces that feel intentional. I like solving practical problems:
-            schedule optimization, pathfinding visuals, and benchmarkable data-structure implementations.
-          </p>
-          <div class="cta">
-            <!-- use absolute link so this works from sub-pages too -->
-            <a class="btn" href="index.html#projects">See Projects</a>
-            <a class="btn ghost" href="index.html#career">My Path</a>
+  <main id="main">
+    <section class="cover" id="home" aria-label="Cover">
+      <div class="cover__img" aria-hidden="true"></div>
+
+      <div class="cover__fx" aria-hidden="true">
+        <span class="blob b1"></span>
+        <span class="blob b2"></span>
+        <span class="blob b3"></span>
+      </div>
+
+      <div class="wrap cover__content">
+        <div class="hero">
+          <div class="hero-text reveal">
+            <span class="pill">Computer Science Engineering • ASU • GPA 4.0</span>
+
+            <p class="lede">
+              Full-stack student developer
+              <span class="lede-accent">with a security mindset</span>.
+            </p>
+
+            <p class="sub">
+              I build small, testable features that ship fast and age well.
+              I care about clean data models, measurable performance, and interfaces that feel intentional.
+              Lately I’ve been combining <strong>web dev</strong>, <strong>data analysis</strong>, and <strong>secure defaults</strong>
+              into projects that are actually usable.
+            </p>
+
+            <div class="cta">
+              <a class="btn magnetic" href="./index.html#projects">See Projects</a>
+              <a class="btn ghost magnetic" href="./index.html#career">My Path</a>
+              <a class="btn ghost magnetic" href="./projects.html">All Work</a>
+            </div>
+
+            <div class="micro">
+              <span class="micro-item">Python • Java • C/C++ • SQL</span>
+              <span class="dot" aria-hidden="true"></span>
+              <span class="micro-item">HTML/CSS • Accessibility (ARIA/WCAG)</span>
+              <span class="dot" aria-hidden="true"></span>
+              <span class="micro-item">Git/GitHub workflow</span>
+            </div>
+          </div>
+
+          <div class="hero-photo avatar-wrap reveal" title="Aryan Raval">
+            <span class="avatar-ring">
+              <img class="avatar" src="./assets/aryan.jpeg" alt="Aryan Raval headshot">
+            </span>
+
+            <div class="statbar" aria-label="Quick stats">
+              <div class="stat">
+                <span class="stat-k">Now</span>
+                <span class="stat-v">Library Aide @ ASU</span>
+              </div>
+              <div class="stat">
+                <span class="stat-k">Focus</span>
+                <span class="stat-v">Full-stack + Security</span>
+              </div>
+              <div class="stat">
+                <span class="stat-k">Next</span>
+                <span class="stat-v">Data Analytics & Viz (GCA)</span>
+              </div>
+            </div>
           </div>
         </div>
 
-        <!-- Headshot (single IMG so the browser doesn't pick a missing WebP first) -->
-        <div class="hero-photo avatar-wrap" title="Aryan Raval">
-          <span class="avatar-ring">
-            <img class="avatar" src="assets/aryan.jpeg" alt="Aryan Raval headshot">
-          </span>
+        <div class="scroll-hint" aria-hidden="true">
+          <span class="scroll-pill">Scroll</span>
+          <span class="scroll-line"></span>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="wrap">
-      <h2 class="section-title">About me <span class="rule" aria-hidden="true"></span></h2>
-      <div class="grid">
-        <article class="card">
-          <h3>What I value</h3>
-          <p>
-            Pragmatic architecture, small composable modules, and tests that actually fail when they should.
-            I prove things with data: timing hooks, micro-benchmarks, and clear acceptance criteria.
-          </p>
-        </article>
-        <article class="card">
-          <h3>Outside the editor</h3>
-          <p>
-            I train in <strong>tennis</strong> for consistency and patience. I game in moderation, mostly <strong>Valorant</strong> —
-            strategy and teamwork, not drama.
-          </p>
-        </article>
-        <article class="card">
-          <h3>Toolbox snapshot</h3>
-          <div class="tags">
-            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
-            <span class="tag">C++</span><span class="tag">Python</span><span class="tag">Git</span>
-          </div>
-          <p class="note">Exploring REST, auth, secure defaults, and profiling basics.</p>
-        </article>
-      </div>
-      <p class="note" style="margin-top:10px"><a class="linkish" href="about.html">View full page →</a></p>
-    </div>
-  </section>
+    <section id="about">
+      <div class="wrap">
+        <h2 class="section-title reveal">About me <span class="rule" aria-hidden="true"></span></h2>
 
-  <!-- CAREER -->
-  <section id="career">
-    <div class="wrap">
-      <h2 class="section-title">Career direction <span class="rule" aria-hidden="true"></span></h2>
-      <div class="grid">
-        <article class="card">
-          <h3>Computer science foundation</h3>
-          <ul class="timeline">
-            <li class="tl-item">Data structures and algorithms with correctness + measurement.</li>
-            <li class="tl-item">Systems comfort: version control, basic profiling, test hygiene.</li>
-            <li class="tl-item">Readable, composable modules with clear interfaces.</li>
-          </ul>
-        </article>
-        <article class="card">
-          <h3>Full-stack + cybersecurity</h3>
-          <ul class="timeline">
-            <li class="tl-item">Front-end clarity, state flow, micro-interactions.</li>
-            <li class="tl-item">Security mindset: input handling, least privilege, safe defaults.</li>
-            <li class="tl-item">Goal: To make websites with strong security.</li>
-          </ul>
-          <div class="tags"><span class="tag">REST</span><span class="tag">Auth</span><span class="tag">OWASP basics</span></div>
-        </article>
-      </div>
-      <p class="note" style="margin-top:10px"><a class="linkish" href="career.html">View full page →</a></p>
-    </div>
-  </section>
+        <div class="grid">
+          <article class="card reveal">
+            <h3>What I value</h3>
+            <p>
+              Pragmatic architecture, small composable modules, and tests that actually fail when they should.
+              I prove things with data: micro-benchmarks, timing hooks, and clear acceptance criteria.
+            </p>
+          </article>
 
-  <!-- PROJECTS -->
-  <section id="projects">
-    <div class="wrap">
-      <h2 class="section-title">Projects <span class="rule" aria-hidden="true"></span></h2>
+          <article class="card reveal">
+            <h3>Outside the editor</h3>
+            <p>
+              Tennis for consistency and patience. Valorant in moderation for strategy and teamwork,
+              not drama and ego.
+            </p>
+          </article>
 
-      <article class="card project">
-        <div class="badge">A</div>
-        <div>
-          <h3>Course Scheduler with Conflict Solver</h3>
-          <p class="note">Detects conflicts and proposes valid schedules using interval scheduling.</p>
-          <div class="tags" style="margin-bottom:10px">
-            <span class="tag">Algorithms</span><span class="tag">Interval scheduling</span><span class="tag">Data modeling</span><span class="tag">UX</span>
-          </div>
-          <ul>
-            <li><strong>MVP</strong>: import class blocks, detect conflicts, greedy by earliest finish.</li>
-            <li><strong>Stretch</strong>: constraints, ICS export, heuristic scoring.</li>
-          </ul>
+          <article class="card reveal">
+            <h3>Toolbox snapshot</h3>
+            <div class="tags">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+              <span class="tag">Python</span><span class="tag">Java</span><span class="tag">C/C++</span>
+              <span class="tag">SQL</span><span class="tag">Git/GitHub</span>
+            </div>
+            <p class="note">Exploring REST, auth, secure defaults, and profiling basics.</p>
+          </article>
         </div>
-      </article>
 
-      <article class="card project">
-        <div class="badge">B</div>
-        <div>
-          <h3>Pathfinding Visualizer Pro</h3>
-          <p class="note">Interactive grid visualizer for A*, Dijkstra, BFS/DFS.</p>
-          <div class="tags" style="margin-bottom:10px">
-            <span class="tag">A*</span><span class="tag">Dijkstra</span><span class="tag">BFS/DFS</span><span class="tag">Front-end craft</span>
-          </div>
-          <ul>
-            <li><strong>MVP</strong>: step-through visualization, open/closed sets.</li>
-            <li><strong>Stretch</strong>: weighted terrains, portals, dynamic obstacles, perf benches.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="card project">
-        <div class="badge">C</div>
-        <div>
-          <h3>Interview DS&amp;A Bench Suite</h3>
-          <p class="note">Clean implementations with microbenchmarks for core structures.</p>
-          <div class="tags" style="margin-bottom:10px">
-            <span class="tag">Heap</span><span class="tag">Trie</span><span class="tag">Union-Find</span><span class="tag">RB-Tree</span><span class="tag">Measurement</span>
-          </div>
-          <ul>
-            <li><strong>MVP</strong>: heap, trie, union-find, RB-tree + microbenches.</li>
-            <li><strong>Stretch</strong>: visualization, proofs, perf vs STL.</li>
-          </ul>
-        </div>
-      </article>
-
-      <p class="note" style="margin-top:10px"><a class="linkish" href="projects.html">View full page →</a></p>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="wrap">
-      <h2 class="section-title">Contact <span class="rule" aria-hidden="true"></span></h2>
-      <div class="contact-cards">
-        <a class="btn" href="mailto:aaraval1@asu.edu" aria-label="Email Aryan">Email: aaraval1@asu.edu</a>
-        <a class="btn ghost" href="tel:+16023033970" aria-label="Call Aryan">Phone: (602) 303-3970</a>
-        <a class="btn" href="https://www.linkedin.com/in/aryan-a-raval" target="_blank" rel="noopener" aria-label="LinkedIn profile">LinkedIn: /aryan-a-raval</a>
+        <p class="note" style="margin-top:10px"><a class="linkish" href="./about.html">View full page →</a></p>
       </div>
-      <p class="note" style="margin-top:10px"><a class="linkish" href="contact.html">View full page →</a></p>
-    </div>
-  </section>
+    </section>
+
+    <section id="career">
+      <div class="wrap">
+        <h2 class="section-title reveal">Career direction <span class="rule" aria-hidden="true"></span></h2>
+
+        <div class="grid">
+          <article class="card reveal">
+            <h3>Foundation</h3>
+            <ul class="timeline">
+              <li class="tl-item">Data structures + algorithms with correctness and measurement.</li>
+              <li class="tl-item">Systems comfort: Git workflow, debugging, clean interfaces.</li>
+              <li class="tl-item">Accessibility-first UI patterns (semantic HTML, ARIA, WCAG-aligned).</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Full-stack + cybersecurity</h3>
+            <ul class="timeline">
+              <li class="tl-item">Front-end clarity: state flow and micro-interactions.</li>
+              <li class="tl-item">Security mindset: input handling, least privilege, safe defaults.</li>
+              <li class="tl-item">Goal: build websites that stay secure under real usage.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">REST</span><span class="tag">Auth</span><span class="tag">OWASP basics</span><span class="tag">Threat thinking</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="note" style="margin-top:10px"><a class="linkish" href="./career.html">View full page →</a></p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2 class="section-title reveal">Featured projects <span class="rule" aria-hidden="true"></span></h2>
+
+        <div class="project-grid">
+          <article class="card project reveal tilt">
+            <div class="badge">A</div>
+            <div>
+              <h3>Central Limit Theorem Analysis (BMW Pricing)</h3>
+              <p class="note">IEE 380: sampling experiments + visuals showing convergence toward normality.</p>
+              <div class="tags" style="margin-bottom:10px">
+                <span class="tag">Python</span><span class="tag">Statistics</span><span class="tag">EDA</span><span class="tag">Visualization</span>
+              </div>
+              <ul>
+                <li>Drew repeated samples (sizes 5, 10, 15), computed means/SDs, compared distributions.</li>
+                <li>Interpreted variance shrink via standard error as sample size increased.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card project reveal tilt">
+            <div class="badge">B</div>
+            <div>
+              <h3>Smart Visor for Assisting the Visually Impaired</h3>
+              <p class="note">Raspberry Pi prototype with ultrasonic/IR sensors + audio proximity feedback.</p>
+              <div class="tags" style="margin-bottom:10px">
+                <span class="tag">Raspberry Pi</span><span class="tag">Sensors</span><span class="tag">Prototyping</span><span class="tag">Iteration</span>
+              </div>
+              <ul>
+                <li>~65% accuracy in basic object/color identification; iterated thresholds for reliability.</li>
+                <li>Built for real-time alerts with practical constraints.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card project reveal tilt">
+            <div class="badge">C</div>
+            <div>
+              <h3>Client Coursework: Accessible Web Improvements</h3>
+              <p class="note">Semantic HTML, ARIA roles, optimized assets, measurable UX gains.</p>
+              <div class="tags" style="margin-bottom:10px">
+                <span class="tag">Accessibility</span><span class="tag">Performance</span><span class="tag">Git workflow</span><span class="tag">QA</span>
+              </div>
+              <ul>
+                <li>Used issues/branches/PRs/code review to keep work traceable and maintainable.</li>
+                <li>Rapid prototypes with AI tools, then human-reviewed to production quality.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="center-row" style="margin-top:14px">
+          <a class="btn ghost magnetic" href="./projects.html">View all projects →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2 class="section-title reveal">Contact <span class="rule" aria-hidden="true"></span></h2>
+
+        <div class="contact-cards reveal">
+          <a class="btn magnetic" href="mailto:aaravalint@asu.edu" aria-label="Email Aryan">Email: aaravalint@asu.edu</a>
+          <a class="btn ghost magnetic" href="tel:+16023033970" aria-label="Call Aryan">Phone: (602) 303-3970</a>
+          <a class="btn magnetic" href="https://www.linkedin.com/in/aryan-a-raval" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+            LinkedIn: /aryan-a-raval
+          </a>
+        </div>
+
+        <p class="note" style="margin-top:10px"><a class="linkish" href="./contact.html">View full page →</a></p>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    <div class="wrap" style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap">
+    <div class="wrap footer-row">
       <span class="note">© 2025 Aryan Raval</span>
-      <span class="note">Built with HTML + CSS.</span>
+      <span class="note">Built with HTML + CSS + a little JavaScript.</span>
     </div>
   </footer>
+
+  <script src="./script.js?v=1" defer></script>
 </body>
 </html>

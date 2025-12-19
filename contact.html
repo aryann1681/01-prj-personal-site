@@ -4,37 +4,50 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Contact — Aryan Raval</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Contact Aryan Raval." />
+  <link rel="stylesheet" href="./styles.css?v=1" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <h1 class="sr-only">Contact Aryan Raval</h1>
+
   <header>
     <div class="wrap nav">
-      <a class="brand" href="index.html#home" aria-label="Go to home">
-        <span class="spark"></span><span>Aryan Raval</span>
+      <a class="brand" href="./index.html#home" aria-label="Go to home">
+        <span class="spark" aria-hidden="true"></span><span class="brand-text">Aryan Raval</span>
       </a>
-      <nav style="display:flex;gap:8px">
-        <a href="about.html">About</a>
-        <a href="career.html">Career</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html" class="btn" aria-current="page">Contact</a>
+      <nav class="navlinks" aria-label="Primary navigation">
+        <a href="./about.html">About</a>
+        <a href="./career.html">Career</a>
+        <a href="./projects.html">Projects</a>
+        <a href="./contact.html" class="btn" aria-current="page">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main class="wrap">
-    <section style="padding-top:34px">
-      <h2 class="section-title">Contact <span class="rule"></span></h2>
-      <div class="contact-cards">
-        <a class="btn" href="mailto:aaraval1@asu.edu">Email: aaraval1@asu.edu</a>
-        <a class="btn ghost" href="tel:+16023033970">Phone: (602) 303-3970</a>
-        <a class="btn" href="https://www.linkedin.com/in/aryan-a-raval" target="_blank" rel="noopener">LinkedIn: /aryan-a-raval</a>
+  <main id="main" class="wrap">
+    <section class="page-top">
+      <h2 class="section-title reveal">Contact <span class="rule" aria-hidden="true"></span></h2>
+
+      <p class="note reveal" style="max-width:72ch">
+        Email is best for internships, collaborations, and anything serious.
+      </p>
+
+      <div class="contact-cards reveal">
+        <a class="btn magnetic copyable" data-copy="aaravalint@asu.edu" href="mailto:aaravalint@asu.edu">Email: aaravalint@asu.edu</a>
+        <a class="btn ghost magnetic copyable" data-copy="+16023033970" href="tel:+16023033970">Phone: (602) 303-3970</a>
+        <a class="btn magnetic" href="https://www.linkedin.com/in/aryan-a-raval" target="_blank" rel="noopener">LinkedIn: /aryan-a-raval</a>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="wrap"><span class="note">© 2025 Aryan Raval</span></div>
+    <div class="wrap footer-row">
+      <span class="note">© 2025 Aryan Raval</span>
+      <span class="note">Built with HTML + CSS.</span>
+    </div>
   </footer>
+
+  <script src="./script.js?v=1" defer></script>
 </body>
 </html>

@@ -4,47 +4,91 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>About — Aryan Raval</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="About Aryan Raval — CS Engineering student at ASU focused on full-stack development, accessibility, and security." />
+  <link rel="stylesheet" href="./styles.css?v=1" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <h1 class="sr-only">About Aryan Raval</h1>
+
   <header>
     <div class="wrap nav">
-      <a class="brand" href="index.html#home" aria-label="Go to home">
-        <span class="spark"></span><span>Aryan Raval</span>
+      <a class="brand" href="./index.html#home" aria-label="Go to home">
+        <span class="spark" aria-hidden="true"></span><span class="brand-text">Aryan Raval</span>
       </a>
-      <nav style="display:flex;gap:8px">
-        <a href="about.html" aria-current="page">About</a>
-        <a href="career.html">Career</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html" class="btn">Contact</a>
+      <nav class="navlinks" aria-label="Primary navigation">
+        <a href="./about.html" aria-current="page">About</a>
+        <a href="./career.html">Career</a>
+        <a href="./projects.html">Projects</a>
+        <a href="./contact.html" class="btn">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main class="wrap">
-    <section style="padding-top:34px">
-      <h2 class="section-title">About me <span class="rule"></span></h2>
+  <main id="main" class="wrap">
+    <section class="page-top">
+      <h2 class="section-title reveal">About me <span class="rule" aria-hidden="true"></span></h2>
+
       <div class="grid">
-        <article class="card">
-          <h3>What I value</h3>
-          <p>Pragmatic architecture, small composable modules, and tests that actually fail when they should. Data-driven decisions via timing hooks and micro-benchmarks.</p>
+        <article class="card reveal">
+          <h3>Core approach</h3>
+          <p>
+            I like work that’s measurable. If something is “faster,” I want a before/after.
+            If it’s “clean,” I want clear interfaces. If it’s “secure,” I want safe defaults and input handling that doesn’t collapse in real use.
+          </p>
         </article>
-        <article class="card">
+
+        <article class="card reveal">
+          <h3>What I’m building toward</h3>
+          <p>
+            Full-stack engineering with a security mindset: data validation, least privilege, and UX that prevents mistakes.
+            I’m also expanding into analytics and visualization (GCA planned).
+          </p>
+          <div class="tags" style="margin-top:10px">
+            <span class="tag">Secure defaults</span><span class="tag">Accessibility</span><span class="tag">Performance</span><span class="tag">Data modeling</span>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <h3>Toolbox</h3>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">Java</span><span class="tag">C</span><span class="tag">C++</span><span class="tag">C#</span>
+            <span class="tag">SQL</span><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span>
+            <span class="tag">Excel</span><span class="tag">Tableau</span><span class="tag">Git/GitHub</span><span class="tag">LaTeX</span>
+          </div>
+          <p class="note" style="margin-top:10px">
+            I care about readability, debugging discipline, and building features that don’t crumble after week two.
+          </p>
+        </article>
+      </div>
+
+      <div class="grid" style="margin-top:18px">
+        <article class="card reveal">
           <h3>Outside the editor</h3>
-          <p>Tennis for patience and consistency. Valorant in moderation for strategy and teamwork, not drama.</p>
+          <p>
+            Tennis for patience and consistency. Gaming for strategy and teamwork.
+          </p>
         </article>
-        <article class="card">
-          <h3>Toolbox snapshot</h3>
-          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">C++</span><span class="tag">Python</span><span class="tag">Git</span></div>
-          <p class="note">Exploring REST, auth, secure defaults, and profiling basics.</p>
+
+        <article class="card reveal">
+          <h3>Quick facts</h3>
+          <ul class="timeline">
+            <li class="tl-item"><strong>ASU</strong> — B.S. Computer Science Engineering (May 2027)</li>
+            <li class="tl-item"><strong>GPA</strong> — 4.0/4.0</li>
+            <li class="tl-item"><strong>Interests</strong> — full-stack, data analysis, accessibility, security</li>
+          </ul>
         </article>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="wrap"><span class="note">© 2025 Aryan Raval</span></div>
+    <div class="wrap footer-row">
+      <span class="note">© 2025 Aryan Raval</span>
+      <span class="note">Built with HTML + CSS.</span>
+    </div>
   </footer>
+
+  <script src="./script.js?v=1" defer></script>
 </body>
 </html>
